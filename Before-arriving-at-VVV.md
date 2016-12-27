@@ -21,3 +21,21 @@ Once done, ask to [**join our team**](https://github.com/orgs/vvv-school/teams/v
 int main() {
 }
 ```
+
+## Gearing up
+In view of attending the school, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace at the school by taking some refresher training. Don't worry though, we're going to cover most of the following points together (some are considered prerequisites, e.g. C++, Linux):
+
+- [Ubuntu: A beginner's Guide](http://www.makeuseof.com/tag/ubuntu-an-absolute-beginners-guide).
+- [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php).
+- [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
+- [Learning Git](http://learngitbranching.js.org).
+- [Try Git](https://try.github.io/levels/1/challenges/1).
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
+- [The complete guide to Git](https://git-scm.com/doc).
+- [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
+- [Yarp](http://www.yarp.it/tutorials.html).
+- [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
+
+#### AOB
+- How to trim (survive) [GitHub notifications](https://help.github.com/articles/about-notifications). Disable them all is not an option 😏
+- We have also an active community on [![iCub Research](http://ssl.gstatic.com/images/icons/gplus-32.png)](https://plus.google.com/u/0/communities/116897884020660435466?prsrc=3) 😛.
