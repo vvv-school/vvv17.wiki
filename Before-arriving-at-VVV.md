@@ -21,6 +21,9 @@ Login credentials are ...
 
 ## Test your installation
 ```sh
+$ yarp namespace /username
+```
+```sh
 $ yarp check
 ```
 ```sh
