@@ -1,5 +1,5 @@
 Welcome to the VVV17 wiki!
 
-- [**Instructions**](instructions)
+- [**Instructions**](Instructions)
 - **Assignments**
-- [**Material**](meterial) (VM, slides ...)
+- [**Material**](Material) (VM, slides ...)
