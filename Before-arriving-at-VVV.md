@@ -12,7 +12,7 @@ Make sure the email you provide is active: GitHub will send you notifications ðŸ
 All these info will help us find you on GitHub if your _fancy username_ won't give enough hints ðŸ˜„.
 
 ## Join our school
-Once done, ask to [**join our team**](https://github.com/orgs/vvv-school/teams/vvv17-participants).
+Once done, ask to [**join our team**](https://github.com/orgs/vvv-school/teams/vvv17-students).
 
 ## Download our VM
 
