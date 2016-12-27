@@ -9,7 +9,7 @@
    - _Picture_ (not really required 😉)
 
 Make sure the email you provide is active: GitHub will send you notifications 🔔.
-All these info will help us find you on GitHub if your _fancy username_ won't give enough hints 😄.
+All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our school
 Once you have a GitHub profile, ask us to [**Join the Team**](https://github.com/orgs/vvv-school/teams/vvv17-students).
