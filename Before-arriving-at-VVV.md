@@ -1,5 +1,5 @@
 ## Create your GitHub profile
-- If you're not a GitHubber yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
+- If you're not a _GitHubber_ yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
   We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) extensively during the school for hosting code and materials so as collaborate all together ✨  
 - Thus, provide a **complete profile** 📝, detailing your:
    - _Name_
