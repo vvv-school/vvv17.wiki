@@ -1,6 +1,4 @@
-## Before you arrive at VVV
-
-#### Create your GitHub profile
+## Create your GitHub profile
 - If you're not a GitHubber yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
   We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) extensively during the school for hosting code and materials so as collaborate all together ✨  
 - Thus, provide a **complete profile** 📝, detailing your:
@@ -11,13 +9,12 @@
 
 These info will help us find you on GitHub if your _fancy username_ won't give enough hints 😄 
 
-#### Join our school
+## Join our school
 Once done, ask to [**join our team**](https://github.com/orgs/vvv-school/teams/vvv17-participants).
 
+## Download our VM
 
-#### Download our VM
-
-#### Test your installation
+## Test your installation
 ```cpp
 int main() {
 }
