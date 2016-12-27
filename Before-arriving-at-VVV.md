@@ -11,15 +11,20 @@
 Make sure the email you provide is active: GitHub will send you notifications 🔔.
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
-## Join our school
+## Join our School
 Once you have a GitHub account, ask us to [**Join the Team**](https://github.com/orgs/vvv-school/teams/vvv17-students).
 
-## Download our VM
+## Download our Virtual Machine (VM)
+We make available an **Ubuntu 16.04 VM** based on **VMWare**.
+Download it from ...
+Login credentials are ...
 
 ## Test your installation
-```cpp
-int main() {
-}
+```sh
+$ yarp check
+```
+```sh
+$ iCub_SIM
 ```
 
 ## Gearing up
