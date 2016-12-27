@@ -12,7 +12,7 @@
 These info will help us find you on GitHub if your _fancy username_ won't give enough hints 😄 
 
 #### Join our school
-Once done, 
+Once done, ask to [**join our team**](https://github.com/orgs/vvv-school/teams/vvv17-participants).
 
 
 #### Download our VM
