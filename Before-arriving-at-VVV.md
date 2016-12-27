@@ -1,4 +1,4 @@
-## Create your GitHub profile
+## Create your GitHub account
 - If you're not a _GitHubber_ yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
   We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) extensively during the school for hosting code and material so as collaborate all together ✨  
 - Thus, provide a **complete profile** 📝, detailing your:
@@ -12,7 +12,7 @@ Make sure the email you provide is active: GitHub will send you notifications �
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our school
-Once you have a GitHub profile, ask us to [**Join the Team**](https://github.com/orgs/vvv-school/teams/vvv17-students).
+Once you have a GitHub account, ask us to [**Join the Team**](https://github.com/orgs/vvv-school/teams/vvv17-students).
 
 ## Download our VM
 
