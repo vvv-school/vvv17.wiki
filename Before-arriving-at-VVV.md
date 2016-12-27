@@ -5,8 +5,10 @@
    - _Name_
    - _Surname_
    - _Institution_
+   - _Email_ (can be kept hidden)
    - _Picture_ (not really required 😉)
 
+Make sure the email you provide is active: GitHub will send you notifications 🔔
 These info will help us find you on GitHub if your _fancy username_ won't give enough hints 😄 
 
 ## Join our school
