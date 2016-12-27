@@ -37,5 +37,5 @@ In view of attending the school, there might be still some time you want to expl
 - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
 
 #### AOB
-- How to trim (survive) [GitHub notifications](https://help.github.com/articles/about-notifications) 🔔. Disable them all is not an option 😏
+- How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications/) 🔔. Disable them all is not an option 😏
 - We have also an active community on [![iCub Research](http://ssl.gstatic.com/images/icons/gplus-32.png)](https://plus.google.com/u/0/communities/116897884020660435466?prsrc=3) you might want to subscribe to 😛.
