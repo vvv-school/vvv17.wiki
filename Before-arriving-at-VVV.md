@@ -42,6 +42,7 @@ In view of attending the school, there might be still some time you want to expl
 - [Learning Git](http://learngitbranching.js.org).
 - [Try Git](https://try.github.io/levels/1/challenges/1).
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
+- [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html).
 - [The complete guide to Git](https://git-scm.com/doc).
 - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
 - [Yarp](http://www.yarp.it/tutorials.html).
