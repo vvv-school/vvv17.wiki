@@ -1,1 +1,1 @@
-buh
+(https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assigments.md)
