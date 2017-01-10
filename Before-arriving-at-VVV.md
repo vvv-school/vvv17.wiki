@@ -31,16 +31,16 @@ Run first check:
 ```sh
 $ yarp check
 ```
-expecting as final result: ***Yarp seems okay, but there is no name server available***.
+expecting as final result the string: "***Yarp seems okay, but there is no name server available***".
 
-Proceed with more complete demo:
+Proceed with a more complete demo:
 ```sh
 $ cd $ROBOT_CODE
 $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
 $ ./test.sh
 ```
-getting this animation:
+getting the animation below :tada:
 
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
