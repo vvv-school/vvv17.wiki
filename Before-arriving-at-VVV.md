@@ -15,17 +15,23 @@ All these info will help us find you on GitHub even if your _fancy username_ won
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Download our Virtual Machine (VM)
-We make available an **Ubuntu 16.04 VM** based on **VMWare**.
-Download it from ...
-Login credentials are ...
+We have made available an **Ubuntu 16.04** VM based on **VMWare**.
+
+- Download it from ...
+- **Credentials** are:
+   - login: **icub**.
+   - password: **icub**.
 
 ## Test your installation
+Set your namespace to prevent clash with other students when connected to the same network:
 ```sh
-$ yarp namespace /username
+$ yarp namespace /your-github-username
 ```
+Run first checks:
 ```sh
 $ yarp check
 ```
+Expecting as final result: ***Yarp seems okay, but there is no name server available***.
 ```sh
 $ iCub_SIM
 ```
