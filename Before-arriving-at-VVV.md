@@ -19,22 +19,30 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download it from ...
 - **Credentials** are:
-   - login: **icub**.
-   - password: **icub**.
+   - _login_: **icub**.
+   - _password_: **icub**.
 
 ## Test your installation
 Set your namespace to prevent clash with other students when connected to the same network:
 ```sh
 $ yarp namespace /your-github-username
 ```
-Run first checks:
+Run first check:
 ```sh
 $ yarp check
 ```
-Expecting as final result: ***Yarp seems okay, but there is no name server available***.
+expecting as final result: ***Yarp seems okay, but there is no name server available***.
+
+Proceed with more complete demo:
 ```sh
-$ iCub_SIM
+$ cd $ROBOT_CODE
+$ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
+$ cd tutorial_cartesian-interface/smoke-test
+$ ./test.sh
 ```
+getting this animation:
+
+![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
