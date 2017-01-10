@@ -27,15 +27,18 @@ Set your namespace to prevent clash with other students when connected to the sa
 ```sh
 $ yarp namespace /your-github-username
 ```
-Run first check:
+Launch the yarp name server for the first time
+```sh
+$ yarpserver
+```
+Open up a new console and run the first check:
 ```sh
 $ yarp check
 ```
-expecting as final result the string: "***Yarp seems okay, but there is no name server available***".
+expecting as final result the string: "***YARP seems okay!***".
 
 Proceed with a more complete demo:
 ```sh
-$ cd $ROBOT_CODE
 $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
 $ ./test.sh
