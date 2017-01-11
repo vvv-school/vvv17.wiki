@@ -18,7 +18,7 @@ Once you have a GitHub account, ask us to **join the team** dropping an ✉️ t
 You can **install yourself the code** we will use at the school or **download a Virtual Machine (VM)** we prepared to make your life easier 😉 
 
 ### Install the code yourself
-Refer to this [**quick guide**](../instructions/how-to-prepare-your-system.md).
+Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md).
 
 ### Download our Virtual Machine
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
