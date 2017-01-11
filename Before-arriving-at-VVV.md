@@ -14,7 +14,13 @@ All these info will help us find you on GitHub even if your _fancy username_ won
 ## Join our School
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
-## Download our Virtual Machine (VM)
+## Prepare your system
+You can **install yourself the code** we will use at the school or **download a Virtual Machine (VM)** we prepared to make your life easier 😉 
+
+### Install the code yourself
+Refer to this [**quick guide**](../instructions/how-to-prepare-your-system.md).
+
+### Download our Virtual Machine
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
