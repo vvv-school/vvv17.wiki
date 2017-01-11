@@ -17,8 +17,9 @@ Once you have a GitHub account, ask us to **join the team** dropping an ✉️ t
 ## Download our Virtual Machine (VM)
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
-- Download it from ...
-- **Credentials** are:
+- Download and install [**VMWare**](http://www.vmware.com/products/player/playerpro-evaluation.html)
+- Download our **VM**
+- VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
 
