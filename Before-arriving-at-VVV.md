@@ -12,7 +12,7 @@ Make sure the email you provide is active: GitHub will send you notifications �
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Setup git configuration
-Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps you can jump to the next section.
+Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over.
 ```sh
 $ git config --global user.name "[firstname lastname]"
 $ git config --global user.email "[valid email]"
@@ -24,7 +24,7 @@ $ git config --global color.ui auto
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Prepare your system
-You can **install yourself the code** we will use at the school or **download a Virtual Machine (VM)** we prepared to make your life easier 😉 
+You can [**install yourself the code**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
 
 ### Install the code yourself
 Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md).
