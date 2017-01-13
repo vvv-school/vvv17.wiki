@@ -16,6 +16,7 @@ Let's configure [**git**](https://git-scm.com) on your machine. If you have alre
 ```sh
 $ git config --global user.name "[firstname lastname]"
 $ git config --global user.email "[valid email]"
+$ git config --global color.pager true
 $ git config --global color.ui auto
 ```
 
