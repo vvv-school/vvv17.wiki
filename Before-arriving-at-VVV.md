@@ -11,15 +11,6 @@
 Make sure the email you provide is active: GitHub will send you notifications 🔔.
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
-## Setup git configuration
-Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over.
-```sh
-$ git config --global user.name "[firstname lastname]"
-$ git config --global user.email "[valid email]"
-$ git config --global color.pager true
-$ git config --global color.ui auto
-```
-
 ## Join our School
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
@@ -40,6 +31,13 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
+- Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over.
+```sh
+$ git config --global user.name "[firstname lastname]"
+$ git config --global user.email "[valid email]"
+$ git config --global color.pager true
+$ git config --global color.ui auto
+```
 
 ## Test your installation
 Set your namespace to prevent clash with other students when connected to the same network:
