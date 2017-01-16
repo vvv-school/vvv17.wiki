@@ -23,6 +23,9 @@ $ git config --global color.ui auto
 ## Join our School
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
+## Get ready to introduce yourself
+Please, prepare one slide to introduce yourself during the **Students presentations** on the evening of the first day.
+
 ## Prepare your system
 You can [**install the code on your own**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
 
