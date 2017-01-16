@@ -24,7 +24,7 @@ $ git config --global color.ui auto
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Prepare your system
-You can [**install yourself the code**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
+You can [**install the code on your own**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
 
 ### Install the code yourself
 Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md).
