@@ -39,6 +39,14 @@ $ git config --global user.email "[valid email]"
 $ git config --global color.pager true
 $ git config --global color.ui auto
 ```
+- Activate the MATLAB installation.
+You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit the following [link](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL))
+
+Once you obtained you trial licence you can launch the installer already downloaded in the VM:
+```
+sudo ~/Downloads/matlab_R2106b_glnxa64/install
+```
+and follow the instructions. More details at [How to prepare your system](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink)
 
 ## Test your installation
 Set your namespace to prevent clash with other students when connected to the same network:
