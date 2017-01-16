@@ -6,7 +6,7 @@
    - _Surname_
    - _Institution_
    - _Email_ (can be kept hidden)
-   - _Picture_ (not really required 😉)
+   - _Picture_ (not mandatory, but we appreciate it 😉)
 
 Make sure the email you provide is active: GitHub will send you notifications 🔔.
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
@@ -15,7 +15,7 @@ All these info will help us find you on GitHub even if your _fancy username_ won
 Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv17@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Get ready to introduce yourself
-Please, prepare one slide to introduce yourself during the **Students presentations** on the evening of the first day.
+Please, prepare one slide to introduce yourself during the **Students presentations** on the evening of the first day. Then, send us the slide via [✉️](mailto:vvv17@icub.iit.it).
 
 ## Prepare your system
 You can [**install the code on your own**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
