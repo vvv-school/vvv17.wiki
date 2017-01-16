@@ -19,7 +19,7 @@ Once you have a GitHub account, ask us to **join the team** dropping an ✉️ t
 Please, **prepare one slide** to introduce yourself during the **Students presentations** on the evening of the first day. Then, **send us** the slide via [✉️](mailto:vvv17@icub.iit.it).
 
 ## Prepare your system
-You can [**install the code on your own**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
+You can [**install on your own the code**](#install-the-code-yourself) we will use at the school or [**download a Virtual Machine (VM)**](#download-our-virtual-machine) we prepared to make your life easier 😉 
 
 ### Install the code yourself
 Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md).
