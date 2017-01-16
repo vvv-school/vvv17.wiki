@@ -41,14 +41,14 @@ $ git config --global color.pager true
 $ git config --global color.ui auto
 ```
 - Activate the MATLAB installation.
-You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit the following [link](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL))
+You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit the following [**link**](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL)).
 
-Once you obtained your trial licence you can launch the installer already downloaded in the VM:
-```
+Once you obtained your trial licence, you can launch the installer already downloaded in the VM:
+```sh
 sudo ~/Downloads/matlab_R2106b_glnxa64/install
 ```
-and follow the instructions. More details at [How to prepare your system](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink)
-Open matlab to check that the license has been correctly activated.
+and follow the instructions. More details can be found in our [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink).
+Open Matlab to check that the license has been correctly activated.
 
 ⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do this, open the terminal, move to the `codyco-superbuild` build folder with
 ```sh
