@@ -27,7 +27,7 @@ Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
-- Download our **VM**
+- Download our **VM** (_will be available soon_)
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
