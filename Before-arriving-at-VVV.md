@@ -29,6 +29,7 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
 - Download our **VM** (_will be available soon_)
+- When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
@@ -49,7 +50,7 @@ sudo ~/Downloads/matlab_R2106b_glnxa64/install
 and follow the instructions. More details at [How to prepare your system](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink)
 Open matlab to check that the license has been correctly activated.
 
-⚠️ Because of the need to activate Matlab on a person-basis you have to finalize the installation of `codyco-superbuild` now. To do this, open the terminal, move to the `codyco-superbuild` build folder with
+⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do this, open the terminal, move to the `codyco-superbuild` build folder with
 ```sh
 $ cd $ROBOT_CODE/codyco-superbuild/build
 ```
