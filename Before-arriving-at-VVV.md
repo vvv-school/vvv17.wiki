@@ -50,15 +50,15 @@ sudo ~/Downloads/matlab_R2106b_glnxa64/install
 and follow the instructions. More details can be found in our [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
 
-⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do this, open the terminal, move to the `codyco-superbuild` build folder with
+⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do so, open the terminal, move to the `codyco-superbuild` build directory:
 ```sh
 $ cd $ROBOT_CODE/codyco-superbuild/build
 ```
-update the CMake configuration with the following command
+update the CMake configuration:
 ```sh
 $ cmake . -DCODYCO_USES_MATLAB:BOOL=ON
 ```
-and finally, compile the code with
+and finally, compile the code:
 ```sh
 $ make
 ```
