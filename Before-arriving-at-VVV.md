@@ -84,7 +84,7 @@ $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
 $ ./test.sh
 ```
-getting the animation below :tada:
+getting the outcome below :tada:
 
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
