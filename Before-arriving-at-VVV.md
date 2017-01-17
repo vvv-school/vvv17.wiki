@@ -33,7 +33,7 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
 - Download our **VM**:
-  - URL: [ftps://ftp.iit.it](ftps://ftp.iit.it)
+  - URL: **ftps://ftp.iit.it**
   - Protocol: **FTPS**
   - Port: **990**
   - User:
