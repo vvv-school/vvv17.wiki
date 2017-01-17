@@ -13,10 +13,10 @@ Make sure the email you provide is active: GitHub will send you notifications �
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our School
-Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv-admin@icub.iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
+Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv-admin@iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Get ready to introduce yourself
-Please, **prepare one slide** to introduce yourself during the **Students presentations** on the evening of the first day. Then, **send us** the slide via [✉️](mailto:vvv-admin@icub.iit.it).
+Please, **prepare one slide** to introduce yourself during the **Students presentations** on the evening of the first day. Then, **send us** the slide via [✉️](mailto:vvv-admin@iit.it).
 
 ## Prepare your system
 
