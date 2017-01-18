@@ -37,14 +37,14 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
-- Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over.
+- Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
 ```sh
 $ git config --global user.name "[firstname lastname]"
 $ git config --global user.email "[valid email]"
 $ git config --global color.pager true
 $ git config --global color.ui auto
 ```
-- Install NAO components for ROS
+- Install NAO components for ROS:
 ```sh
 $ sudo apt-get install ros-kinetic-nao-robot
 $ sudo apt-get install ros-kinetic-nao-meshes
