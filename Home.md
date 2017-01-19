@@ -4,4 +4,4 @@
 - 📝 [**Instructions for completing assignments**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md) (stick to [**Smoke Testing**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md#smoke-testing)) 
 - 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
 - 📖 [**School material**](School material)
-- 😜 [**Fun zone**](Fan zone)
+- 😜 [**Fun zone**](Fun zone)
