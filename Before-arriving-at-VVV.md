@@ -32,7 +32,12 @@ Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
-- Download our [**VM**](https://mega.nz/#!TlhRUKwI!38w2FtrHxj30TFLqlqRu8xYRs2I3gQ99uXfg5v4rjrg).
+- Download our **VM** via _FTPS_:
+  - URL: **ftps://ftp.iit.it**
+  - Port: **90** (default for FTPS)
+  - File: **/vvv/iCub_Ubuntu_16.04_x64.zip**
+  - Username: **vvv2017**
+  - Password: **vvv2017**
 - When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
 - VM's **credentials** are:
    - _login_: **icub**.
