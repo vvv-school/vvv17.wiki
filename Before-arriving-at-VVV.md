@@ -32,8 +32,7 @@ Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
-- Download our **VM** via _FTPS_:
-  - Get any free FTP client (e.g. [FileZilla](https://filezilla-project.org))
+- Download our **VM** via _FTPS_ (you need a FTP client like [FileZilla](https://filezilla-project.org)):
   - URL: **ftp.iit.it**
   - Port: **990** (default for FTPS)
   - File: **/vvv/iCub_Ubuntu_16.04_x64.zip**
