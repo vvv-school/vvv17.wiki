@@ -33,7 +33,7 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
 - Download our **VM** via _FTPS_:
-  - URL: **ftps://ftp.iit.it**
+  - URL: **ftp.iit.it**
   - Port: **990** (default for FTPS)
   - File: **/vvv/iCub_Ubuntu_16.04_x64.zip**
   - Username: **vvv2017**
