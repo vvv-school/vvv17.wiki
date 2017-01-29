@@ -13,7 +13,6 @@
 - [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
 - [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
 - [`tutorial_RFModule`](https://github.com/vvv-school/tutorial_RFModule)
-- [`tutorial_RFModule`](https://github.com/vvv-school/tutorial_RFModule)
 - [`tutorial_yarp-multithreading`](https://github.com/vvv-school/tutorial_yarp-multithreading)
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
 - [`assignment_producer-consumer`](https://github.com/vvv-school/assignment_producer-consumer)
