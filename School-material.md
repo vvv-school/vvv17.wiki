@@ -7,8 +7,8 @@
 - [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 ### YARP 
-- [Introduction to software middleware](https://github.com/vvv-school/material_yarp/blob/master/vvv17/software-middleware.pptx)
-- [Code tutorials slides](https://github.com/vvv-school/material_yarp/blob/master/vvv17/code-tutorials.pptx)
+- [Introduction to software middleware](https://github.com/vvv-school/material_yarp/blob/master/vvv17)
+- [Code tutorials slides](https://github.com/vvv-school/material_yarp/blob/master/vvv17)
 - [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
 - [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
