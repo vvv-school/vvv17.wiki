@@ -3,7 +3,8 @@
 ## Day 1 - Monday
 ### [**Git Basics**](../blob/master/material/git)
 ### YARP 
-- Slides: (https://github.com/vvv-school/material_yarp/tree/master/vvv17)
+- Introduction to software middleware (https://github.com/vvv-school/material_yarp/blob/master/vvv17/software-middleware.pptx)
+- Code tutorials slides: (https://github.com/vvv-school/material_yarp/blob/master/vvv17/code-tutorials.pptx)
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_yarpmanager
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_yarp-ports
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_yarp-rpc
