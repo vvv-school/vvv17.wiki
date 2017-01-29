@@ -11,6 +11,7 @@
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_RFModule
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_yarp-multithreading
 - [**YARP tutorial**]: https://github.com/vvv-school/tutorial_yarp-idl
+- [**YARP assignment**] https://github.com/vvv-school/assignment_producer-consumer
 
 ## Day 3 - Wednesday 
 
