@@ -18,6 +18,16 @@
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
 - [`assignment_producer-consumer`](https://github.com/vvv-school/assignment_producer-consumer)
 
-## Day 3 - Wednesday 
+## Day 2 - Tuesday
 
-- [**Robot Kinematics**](../blob/master/material/kinematics)
+## Day 3 - Wednesday
+
+### Robot Kinematics
+- [Course slides](../blob/master/material/kinematics)
+- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+- [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
+- [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
+- [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
+- [`assignment_grasp-it`](https://github.com/vvv-school/assignment_grasp-it)
+
+## Day 4 - Thursday
