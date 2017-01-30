@@ -30,6 +30,16 @@
 - [`assignment_grasp-it`](https://github.com/vvv-school/assignment_grasp-it)
 
 ## Day 4 - Thursday
+
+### Robot Dynamics
+- [Course slides (theory)](#)
+- [Course slides: WholeBody Interface](https://gitpitch.com/robotology/yarp-wholebodyinterface)
+- [Course slides: WB-Toolbox](https://gitpitch.com/robotology/WB-Toolbox)
+- [`tutorial_impedance-control`](https://github.com/vvv-school/tutorial_impedance-control)
+- [`tutorial_impedance-control-simulink`](https://github.com/vvv-school/tutorial_impedance-control-simulink)
+- [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque)
+- [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
+
 ## Day 5 - Friday
 - **Course slides** (tbc-Odone)
 - [`tutorial_find-waly`](https://github.com/vvv-school/tutorial_find-wally)
