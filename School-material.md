@@ -31,7 +31,7 @@
 
 ## Day 4 - Thursday
 ## Day 5 - Friday
-- [Course slides](...) tbc-Odone
+- [Course slides](...) (tbc-Odone)
 - [`tutorial_find-waly`](https://github.com/vvv-school/tutorial_find-wally)
 - [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 - [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
