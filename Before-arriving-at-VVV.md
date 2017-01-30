@@ -86,7 +86,7 @@ $ yarp namespace /your-github-username
 ```
 Launch the yarp name server for the first time
 ```sh
-$ yarpserver
+$ yarpserver --write
 ```
 Open up a new console and run the first check:
 ```sh
