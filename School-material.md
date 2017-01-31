@@ -20,6 +20,7 @@
 - [`tutorial_RFModule`](https://github.com/vvv-school/tutorial_RFModule)
 - [`tutorial_yarp-multithreading`](https://github.com/vvv-school/tutorial_yarp-multithreading)
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
+- [`assignment_codec`](https://github.com/vvv-school/assignment_codec)
 
 ### ROS
 - [Introduction](../blob/master/material/ros/intro.pdf)
