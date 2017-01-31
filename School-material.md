@@ -21,6 +21,10 @@
 - [`tutorial_yarp-multithreading`](https://github.com/vvv-school/tutorial_yarp-multithreading)
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
 
+### ROS
+- [Introduction](../blob/master/material/ros)
+- [Basics for NAO](../blob/master/material/ros)
+
 ## Day 3 - Wednesday
 
 ### Robot Kinematics
