@@ -3,7 +3,7 @@
 ## Day 1 - Monday
 
 ### Git Basics
-- [Crash course](../blob/master/material/git)
+- [Crash course](../blob/master/material/git/git.pdf)
 - [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 ### YARP
@@ -22,13 +22,13 @@
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
 
 ### ROS
-- [Introduction](../blob/master/material/ros)
-- [Basics for NAO](../blob/master/material/ros)
+- [Introduction](../blob/master/material/ros/intro.pdf)
+- [Basics for NAO](../blob/master/material/ros/basics-nao.pdf)
 
 ## Day 3 - Wednesday
 
 ### Robot Kinematics
-- [Course slides](../blob/master/material/kinematics)
+- [Course slides](../blob/master/material/kinematics/motor-control-kinematics.pdf)
 - [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 - [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
 - [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
