@@ -39,7 +39,7 @@
 ## Day 4 - Thursday
 
 ### Robot Dynamics
-- [Course slides: Theory](https://github.com/vvv-school/material_dynamics)
+- [Course slides: Theory](https://github.com/vvv-school/material_dynamics/tree/master/slides)
 - [Course slides: WholeBody Interface](https://gitpitch.com/robotology/yarp-wholebodyinterface)
 - [Course slides: WB-Toolbox](https://gitpitch.com/robotology/WB-Toolbox)
 - [`tutorial_impedance-control`](https://github.com/vvv-school/tutorial_impedance-control)
