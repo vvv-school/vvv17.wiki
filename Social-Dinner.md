@@ -1,0 +1,46 @@
+The Social Dinner will be at [**Ristorante La Darsena**](https://www.google.it/maps/place/La+Darsena/@44.3358157,9.2141819,17z/data=!3m1!4b1!4m5!3m4!1s0x12d4a0230c3607ef:0xfd291eb596ca6d33!8m2!3d44.3358157!4d9.2163706) on Wed. 8th @ 8pm.
+
+Please check your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
+
+- [ ] Jean-Baptiste Weibel
+- [ ] Nolwenn Briquet-Kerestedjian
+- [ ] Joris Guérin
+- [ ] Bruno Brito
+- [ ] Ingo Keller 
+- [ ] Bence Magyar 
+- [ ] Massimiliano Iacono
+- [ ] Elisa Maiettini 
+- [ ] Gian Maria	Marconi (no fish)
+- [ ] Ana Tenevska
+- [ ] Adrien Malaisé (vegetarian)
+- [ ] TAI PANG, Lawrence Chen
+- [ ] Nuno Duarte 
+- [ ] Pedro Vicente
+- [ ] Lukas Kaul  (Vegetarian)
+- [ ] Fabian Paus
+- [ ] David Busson 
+- [ ] Serhan Barış
+- [ ] Marie Charbonneau (soja, gluten, mushroom, corn)
+- [ ] Dong Hai Phuong Nguyen
+- [ ] Alexis Billier 
+- [ ] Svenja Stark 
+- [ ] Damiano Malafronte 
+- [ ] Chandrakant Bothe
+- [ ] Egor Lakomkin 
+- [ ] Mohammad Ali Zamani 
+- [ ] Alessandra Rossi
+- [ ] Alexandre Antunes 
+- [ ] Kyveli Kompatsiari 
+- [x] Chiara Bartolozzi
+- [ ] Ugo Pattacini
+- [ ] Vadim Tikhanoff
+- [ ] Francesco Nori
+- [x] Lorenzo Natale
+- [x] Francesco Romano
+- [ ] Daniele Pucci
+- [ ] Silvio Traversaro
+- [ ] Arren Glover
+- [ ] Ali Paikan
+- [ ] Giulia Pasquale
+- [ ] Raffaello Camoriano
+
