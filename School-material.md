@@ -77,3 +77,7 @@
 ## Day 8 - Monday
 
 ## Day 9 - Tuesday
+
+## Day 10 - Wednesday
+
+Team work for final assignment 🤖
