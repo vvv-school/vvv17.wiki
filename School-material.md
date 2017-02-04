@@ -55,6 +55,13 @@
 ### Robot Vision
 
 - [Course slides](../blob/master/material/vision/computer_vision.pdf)
-- [`tutorial_find-waly`](https://github.com/vvv-school/tutorial_find-wally)
+- [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 - [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 - [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
+
+## Day 6 - Saturday
+
+### Event Based Vision
+
+- Course slides
+- [`tutorial_event-handling`](https://github.com/vvv-school/event-handling)
