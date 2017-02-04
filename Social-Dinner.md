@@ -32,7 +32,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Alexandre Antunes 
 - [ ] Kyveli Kompatsiari 
 - [x] Chiara Bartolozzi
-- [ ] Ugo Pattacini
+- [x] Ugo Pattacini
 - [ ] Vadim Tikhanoff
 - [ ] Francesco Nori
 - [x] Lorenzo Natale
