@@ -64,4 +64,4 @@
 ### Event Based Vision
 
 - Course slides
-- [`tutorial_event-handling`](https://github.com/vvv-school/event-handling)
+- [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
