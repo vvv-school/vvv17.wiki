@@ -63,7 +63,7 @@
 
 ### Event Based Vision
 
-- Course slides
+- [Course slides](../blob/master/material/event-based-vision/event-based-vision.pdf)
 - [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
 - [`tutorial_event-driven-flow`](https://github.com/vvv-school/tutorial_event-driven-flow)
 - [`assignment_event-orientation-filter`](https://github.com/vvv-school/assignment_event-orientation-filter)
