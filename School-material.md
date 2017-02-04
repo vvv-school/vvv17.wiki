@@ -65,7 +65,7 @@
 
 - Course slides
 - [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
-- [`tutorial_event-driven-flow`](https://github.com/vvv-school/tutorial_driven-flow)
+- [`tutorial_event-driven-flow`](https://github.com/vvv-school/tutorial_event-driven-flow)
 - [`assignment_event-orientation-filter`](https://github.com/vvv-school/assignment_event-orientation-filter)
 - [`assignment_event-spiking-model`](https://github.com/vvv-school/assignment_event-spiking-model)
 - [`assignment_event-saliency-map`](https://github.com/vvv-school/assignment_event-saliency-map)
