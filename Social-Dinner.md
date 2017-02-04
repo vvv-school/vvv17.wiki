@@ -2,7 +2,7 @@ The Social Dinner will be at [**Ristorante La Darsena**](https://www.google.it/m
 
 Please check your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
 
-- [ ] Jean-Baptiste Weibel
+- [x] Jean-Baptiste Weibel
 - [ ] Nolwenn Briquet-Kerestedjian
 - [ ] Joris Guérin
 - [ ] Bruno Brito
