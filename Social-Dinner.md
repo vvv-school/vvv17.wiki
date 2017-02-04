@@ -18,7 +18,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Pedro Vicente
 - [ ] Lukas Kaul  (Vegetarian)
 - [ ] Fabian Paus
-- [ ] David Busson 
+- [x] David Busson 
 - [ ] Serhan Barış
 - [ ] Marie Charbonneau (soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
