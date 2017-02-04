@@ -39,7 +39,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Francesco Romano
 - [ ] Daniele Pucci
 - [ ] Silvio Traversaro
-- [ ] Arren Glover
+- [x] Arren Glover
 - [ ] Ali Paikan
 - [ ] Giulia Pasquale
 - [ ] Raffaello Camoriano
