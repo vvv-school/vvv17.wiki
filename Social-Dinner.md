@@ -11,7 +11,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Massimiliano Iacono
 - [ ] Elisa Maiettini 
 - [ ] Gian Maria	Marconi (no fish)
-- [ ] Ana Tenevska
+- [x] Ana Tanevska
 - [ ] Adrien Malaisé (vegetarian)
 - [ ] TAI PANG, Lawrence Chen
 - [ ] Nuno Duarte 
