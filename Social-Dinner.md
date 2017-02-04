@@ -5,7 +5,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Jean-Baptiste Weibel
 - [ ] Nolwenn Briquet-Kerestedjian
 - [ ] Joris Guérin
-- [ ] Bruno Brito
+- [x] Bruno Brito
 - [ ] Ingo Keller 
 - [ ] Bence Magyar 
 - [ ] Massimiliano Iacono
