@@ -15,3 +15,7 @@ Some will go to Cinque Terre if the weather is not too terrible (but the forecas
 # Work hard
 
 ![students](https://cloud.githubusercontent.com/assets/4537987/22619130/ec56b924-eaed-11e6-927c-52defb9005d5.jpeg)
+
+# Meme contest?
+![dynamics](https://cloud.githubusercontent.com/assets/4137836/22619133/0ee3c158-eaee-11e6-85c3-e4f0890afe7c.jpg)
+
