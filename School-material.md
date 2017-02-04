@@ -69,3 +69,11 @@
 - [`assignment_event-orientation-filter`](https://github.com/vvv-school/assignment_event-orientation-filter)
 - [`assignment_event-spiking-model`](https://github.com/vvv-school/assignment_event-spiking-model)
 - [`assignment_event-saliency-map`](https://github.com/vvv-school/assignment_event-saliency-map)
+
+## Day 7 - Sunday
+
+**Free Day** 🆓🆒 ✨🍷🌅 
+
+## Day 8 - Monday
+
+## Day 9 - Tuesday
