@@ -54,6 +54,7 @@ tests. They are mostly equivalent, except for the following peculiarities:
 ## Evaluation Criteria
 
 In descending priority order:
+
 1. **How many topics** (i.e. Kinematics, Dynamics...) your team has addressed.
 1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to [**@vvv-school/vvv17-teachers**](https://github.com/orgs/vvv-school/teams/vvv17-teachers)' inputs.
 1. How the repository is organized in terms of **code** and **documentation**.
