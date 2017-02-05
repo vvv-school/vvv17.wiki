@@ -75,7 +75,7 @@
 ## Day 8 - Monday
 
 >### Machine Learning
-- Course slides
+- [Material](http://lcsl.mit.edu/courses/icub_2017/index.html)
 
 ## Day 9 - Tuesday
 
