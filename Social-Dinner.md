@@ -22,7 +22,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Serhan Barış
 - [ ] Marie Charbonneau (soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
-- [ ] Alexis Billier 
+- [x] Alexis Billier 
 - [ ] Svenja Stark 
 - [ ] Damiano Malafronte 
 - [ ] Chandrakant Bothe
