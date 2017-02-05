@@ -70,7 +70,7 @@
 
 ## Day 7 - Sunday
 
-**Free Day** 🆓🆒 ✨🍷🌅 
+>**Free Day** 🆓🆒 ✨🍷🌅
 
 ## Day 8 - Monday
 
