@@ -78,6 +78,11 @@
 
 ## Day 9 - Tuesday
 
+### Deep Learning
+
+- [`tutorial_dl-learning`](https://github.com/vvv-school/tutorial_dl-learning)
+- [`assignment_dl-learning`](https://github.com/vvv-school/assignment_dl-learning)
+
 ## Day 10 - Wednesday
 
 Team work for final assignment 🤖
