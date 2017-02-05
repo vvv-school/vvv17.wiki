@@ -16,8 +16,8 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] TAI PANG, Lawrence Chen
 - [x] Nuno Duarte 
 - [x] Pedro Vicente
-- [ ] Lukas Kaul  (Vegetarian)
-- [ ] Fabian Paus
+- [x] Lukas Kaul  (Vegetarian)
+- [x] Fabian Paus
 - [x] David Busson 
 - [x] Serhan Barış
 - [x] Marie Charbonneau (soja, gluten, mushroom, corn)
