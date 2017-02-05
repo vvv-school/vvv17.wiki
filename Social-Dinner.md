@@ -7,7 +7,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Joris Guérin
 - [x] Bruno Brito
 - [x] Ingo Keller (no fish)
-- [ ] Bence Magyar 
+- [x] Bence Magyar 
 - [ ] Massimiliano Iacono
 - [ ] Elisa Maiettini 
 - [ ] Gian Maria	Marconi (no fish)
