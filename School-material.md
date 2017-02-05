@@ -2,11 +2,11 @@
 
 ## Day 1 - Monday
 
-### Git Basics
+>### Git Basics
 - [Crash course](../blob/master/material/git/git.pdf)
 - [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
-### YARP
+>### YARP
 - [Introduction to software middleware](https://github.com/vvv-school/material_yarp/blob/master/vvv17)
 - [Code tutorials slides](https://github.com/vvv-school/material_yarp/blob/master/vvv17)
 - [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
@@ -15,23 +15,23 @@
 
 ## Day 2 - Tuesday
 
-### YARP
+>### YARP
 - [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
 - [`tutorial_RFModule`](https://github.com/vvv-school/tutorial_RFModule)
 - [`tutorial_yarp-multithreading`](https://github.com/vvv-school/tutorial_yarp-multithreading)
 - [`tutorial_yarp-idl`](https://github.com/vvv-school/tutorial_yarp-idl)
 - [`assignment_codec`](https://github.com/vvv-school/assignment_codec)
 
-### ROS
+>### ROS
 - [Introduction](../blob/master/material/ros/intro.pdf)
 - [Basics for NAO](../blob/master/material/ros/basics-nao.pdf)
 
-### Evening talk
+>### Evening talk
 - [Acting and interacting in a real world](http://icub.org/winterschool/slides/2017-IIT-kort.pdf) by Danica Kragic.
 
 ## Day 3 - Wednesday
 
-### Robot Kinematics
+>### Robot Kinematics
 - [Course slides](../blob/master/material/kinematics/motor-control-kinematics.pdf)
 - [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 - [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
@@ -41,7 +41,7 @@
 
 ## Day 4 - Thursday
 
-### Robot Dynamics
+>### Robot Dynamics
 - [Course slides: Theory](https://github.com/vvv-school/material_dynamics/tree/master/slides)
 - [Course slides: WholeBody Interface](https://gitpitch.com/robotology/yarp-wholebodyinterface)
 - [Course slides: WB-Toolbox](https://gitpitch.com/robotology/WB-Toolbox)
@@ -52,8 +52,7 @@
 
 ## Day 5 - Friday
 
-### Robot Vision
-
+>### Robot Vision
 - [Course slides](../blob/master/material/vision/computer_vision.pdf)
 - [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 - [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
@@ -61,8 +60,7 @@
 
 ## Day 6 - Saturday
 
-### Event Based Vision
-
+>### Event Based Vision
 - [Course slides](../blob/master/material/event-based-vision/event-based-vision.pdf)
 - [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
 - [`tutorial_event-driven-flow`](https://github.com/vvv-school/tutorial_event-driven-flow)
@@ -76,18 +74,16 @@
 
 ## Day 8 - Monday
 
-### Machine Learning
-
+>### Machine Learning
 - Course slides
 
 ## Day 9 - Tuesday
 
-### Deep Learning
-
+>### Deep Learning
 - Course slides
 - [`tutorial_dl-tuning`](https://github.com/vvv-school/tutorial_dl-tuning)
 - [`assignment_dl-tuning`](https://github.com/vvv-school/assignment_dl-tuning)
 
 ## Day 10 - Wednesday
 
-Team work for final assignment 🤖
+>Team work for final assignment 🤖
