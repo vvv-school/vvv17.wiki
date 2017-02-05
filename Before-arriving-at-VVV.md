@@ -39,6 +39,7 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
   - Username: **vvv2017**
   - Password: **vvv2017**
 - When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
+- Reserve at least **2048 MB** of memory for the VM. 
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
