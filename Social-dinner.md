@@ -24,7 +24,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Dong Hai Phuong Nguyen
 - [x] Alexis Billier 
 - [ ] Svenja Stark 
-- [ ] Damiano Malafronte 
+- [x] Damiano Malafronte 
 - [ ] Chandrakant Bothe
 - [x] Egor Lakomkin 
 - [ ] Mohammad Ali Zamani 
