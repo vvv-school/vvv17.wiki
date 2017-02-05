@@ -33,7 +33,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Kyveli Kompatsiari 
 - [x] Chiara Bartolozzi
 - [x] Ugo Pattacini
-- [ ] Vadim Tikhanoff
+- [x] Vadim Tikhanoff
 - [ ] Francesco Nori
 - [x] Lorenzo Natale
 - [x] Francesco Romano
