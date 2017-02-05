@@ -76,10 +76,15 @@
 
 ## Day 8 - Monday
 
+### Machine Learning
+
+- Course slides
+
 ## Day 9 - Tuesday
 
 ### Deep Learning
 
+- Course slides
 - [`tutorial_dl-learning`](https://github.com/vvv-school/tutorial_dl-learning)
 - [`assignment_dl-learning`](https://github.com/vvv-school/assignment_dl-learning)
 
