@@ -26,7 +26,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Svenja Stark 
 - [ ] Damiano Malafronte 
 - [ ] Chandrakant Bothe
-- [ ] Egor Lakomkin 
+- [x] Egor Lakomkin 
 - [ ] Mohammad Ali Zamani 
 - [ ] Alessandra Rossi
 - [ ] Alexandre Antunes 
