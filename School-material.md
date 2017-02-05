@@ -86,4 +86,4 @@
 
 ## Day 10 - Wednesday
 
->:busts_in_silhouette: [Team contest](Team contest) for final assignment on the 🤖
+>:busts_in_silhouette: [Team contest](Team contest) as final assignment on the 🤖
