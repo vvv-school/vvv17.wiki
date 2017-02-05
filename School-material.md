@@ -85,8 +85,8 @@
 ### Deep Learning
 
 - Course slides
-- [`tutorial_dl-learning`](https://github.com/vvv-school/tutorial_dl-learning)
-- [`assignment_dl-learning`](https://github.com/vvv-school/assignment_dl-learning)
+- [`tutorial_dl-tuning`](https://github.com/vvv-school/tutorial_dl-learning)
+- [`assignment_dl-tuning`](https://github.com/vvv-school/assignment_dl-learning)
 
 ## Day 10 - Wednesday
 
