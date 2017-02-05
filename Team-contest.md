@@ -40,7 +40,7 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of: _code_, _documentation_, _issues_, _diagrams_, _discussions_, _website front-end_, _pictures_, _videos_...
 
-At the end of the contest, the repositories will be made public :globe_with_meridians:
+At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
 
 ## Robots Characteristics
 We have two robots you can [**book**](http://icub.bookedscheduler.com) for your
