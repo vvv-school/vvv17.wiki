@@ -51,13 +51,6 @@ $ git config --global color.pager true
 $ git config --global color.ui auto
 $ git config --global push.default upstream
 ```
-- Install NAO components for ROS:
-```sh
-$ sudo apt-get install ros-kinetic-nao-robot
-$ sudo apt-get install ros-kinetic-nao-meshes
-$ sudo apt-get install ros-kinetic-naoqi-dcm-driver
-$ sudo apt-get install ros-kinetic-naoqi-bridge
-```
 - Activate the MATLAB installation.
 You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit this [**link**](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL)).
 
