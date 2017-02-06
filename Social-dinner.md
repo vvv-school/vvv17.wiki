@@ -13,7 +13,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Gian Maria	Marconi (no fish)
 - [x] Ana Tanevska
 - [x] Adrien Malaisé (vegetarian)
-- [ ] TAI PANG, Lawrence Chen
+- [x] TAI PANG, Lawrence Chen
 - [x] Nuno Duarte 
 - [x] Pedro Vicente
 - [x] Lukas Kaul  (Vegetarian)
