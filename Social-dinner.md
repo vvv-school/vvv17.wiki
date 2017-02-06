@@ -29,7 +29,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Egor Lakomkin 
 - [x] Mohammad Ali Zamani 
 - [x] Alessandra Rossi
-- [ ] Alexandre Antunes 
+- [x] Alexandre Antunes 
 - [ ] Kyveli Kompatsiari 
 - [x] Chiara Bartolozzi
 - [x] Ugo Pattacini
