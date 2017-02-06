@@ -27,7 +27,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Damiano Malafronte 
 - [ ] Chandrakant Bothe
 - [x] Egor Lakomkin 
-- [ ] Mohammad Ali Zamani 
+- [x] Mohammad Ali Zamani 
 - [x] Alessandra Rossi
 - [ ] Alexandre Antunes 
 - [ ] Kyveli Kompatsiari 
