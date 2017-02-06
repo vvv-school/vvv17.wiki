@@ -21,5 +21,4 @@ Some will go to Cinque Terre if the weather is not too terrible (but the forecas
 # Maybe...
 ![lectures](https://github.com/vvv17-git/assignment_git-vicentepedro/blob/master/images/1izlkd.jpg)
 
-
-![](https://imgflip.com/i/1j37ks)
+![](https://i.imgflip.com/1j37ks.jpg)
