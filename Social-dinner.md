@@ -30,7 +30,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Mohammad Ali Zamani 
 - [x] Alessandra Rossi
 - [x] Alexandre Antunes 
-- [ ] Kyveli Kompatsiari 
+- [x] Kyveli Kompatsiari 
 - [x] Chiara Bartolozzi
 - [x] Ugo Pattacini
 - [x] Vadim Tikhanoff
