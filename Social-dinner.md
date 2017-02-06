@@ -23,7 +23,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Marie Charbonneau (soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
 - [x] Alexis Billier 
-- [ ] Svenja Stark 
+- [x] Svenja Stark (vegetarian)
 - [x] Damiano Malafronte 
 - [ ] Chandrakant Bothe
 - [x] Egor Lakomkin 
