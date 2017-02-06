@@ -68,6 +68,9 @@
 - [`assignment_event-spiking-model`](https://github.com/vvv-school/assignment_event-spiking-model)
 - [`assignment_event-saliency-map`](https://github.com/vvv-school/assignment_event-saliency-map)
 
+>### Evening talk
+- [ Engineering humanoids that grasp, learn from human and experience, and perceive time](../blob/master/material/evening-talks/tamim-asfour.pdf) by Tamim Asfour.
+
 ## Day 7 - Sunday
 
 >**Free Day** 🆓🆒 ✨🍷🌅
