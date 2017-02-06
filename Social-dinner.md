@@ -9,8 +9,8 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Ingo Keller (no fish)
 - [x] Bence Magyar 
 - [ ] Massimiliano Iacono
-- [ ] Elisa Maiettini 
-- [ ] Gian Maria	Marconi (no fish)
+- [x] Elisa Maiettini 
+- [x] Gian Maria	Marconi (no fish)
 - [x] Ana Tanevska
 - [x] Adrien Malaisé (vegetarian)
 - [x] TAI PANG, Lawrence Chen
