@@ -25,7 +25,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Alexis Billier 
 - [x] Svenja Stark (vegetarian)
 - [x] Damiano Malafronte 
-- [ ] Chandrakant Bothe
+- [x] Chandrakant Bothe
 - [x] Egor Lakomkin 
 - [x] Mohammad Ali Zamani 
 - [x] Alessandra Rossi
