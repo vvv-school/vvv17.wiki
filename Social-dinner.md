@@ -10,17 +10,17 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Bence Magyar 
 - [ ] Massimiliano Iacono
 - [x] Elisa Maiettini 
-- [x] Gian Maria	Marconi (no fish)
+- [x] Gian Maria Marconi (no fish)
 - [x] Ana Tanevska
 - [x] Adrien Malaisé (vegetarian)
 - [x] TAI PANG, Lawrence Chen
 - [x] Nuno Duarte 
 - [x] Pedro Vicente
-- [x] Lukas Kaul  (Vegetarian)
+- [x] Lukas Kaul (vegetarian)
 - [x] Fabian Paus
 - [x] David Busson 
 - [x] Serhan Barış
-- [x] Marie Charbonneau (soja, gluten, mushroom, corn)
+- [x] Marie Charbonneau (no soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
 - [x] Alexis Billier 
 - [x] Svenja Stark (vegetarian)
@@ -43,4 +43,3 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Ali Paikan
 - [ ] Giulia Pasquale
 - [x] Raffaello Camoriano
-
