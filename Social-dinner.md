@@ -5,7 +5,8 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Jean-Baptiste Weibel
 - [X] Nolwenn Briquet-Kerestedjian
 - [X] Joris Guérin
-- [x] Bruno Brito
+- [x] Bruno Brito (pizza please)
+- [x] Francois Foerster (pizza please)
 - [x] Ingo Keller (no fish)
 - [x] Bence Magyar 
 - [ ] Massimiliano Iacono
@@ -19,7 +20,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Lukas Kaul (vegetarian)
 - [x] Fabian Paus
 - [x] David Busson 
-- [x] Serhan Barış
+- [x] Barış Serhan (pizza please)
 - [x] Marie Charbonneau (no soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
 - [x] Alexis Billier 
