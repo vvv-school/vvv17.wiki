@@ -69,7 +69,7 @@
 - [`assignment_event-saliency-map`](https://github.com/vvv-school/assignment_event-saliency-map)
 
 >### Evening talk
-- [ Engineering humanoids that grasp, learn from human and experience, and perceive time](../blob/master/material/evening-talks/tamim-asfour.pdf) by Tamim Asfour.
+- [Engineering humanoids that grasp, learn from human and experience, and perceive time](../blob/master/material/evening-talks/tamim-asfour.pdf) by Tamim Asfour.
 
 ## Day 7 - Sunday
 
@@ -80,10 +80,13 @@
 >### Machine Learning
 - [Material](http://lcsl.mit.edu/courses/icub_2017/index.html)
 
+>### Evening talk
+- [Sim-To-Real Robot Learning with Progressive Nets](../blob/master/material/evening-talks/andrei-rusu.pdf) by Andrei Rusu.
+
 ## Day 9 - Tuesday
 
 >### Deep Learning
-- Course slides
+- [Course slides](../blob/master/material/deep-learning/deep-learning.pdf)
 - [`tutorial_dl-tuning`](https://github.com/vvv-school/tutorial_dl-tuning)
 - [`assignment_dl-tuning`](https://github.com/vvv-school/assignment_dl-tuning)
 
