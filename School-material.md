@@ -79,6 +79,7 @@
 
 >### Machine Learning
 - [Material](http://lcsl.mit.edu/courses/icub_2017/index.html)
+- [Labs Solutions](http://lcsl.mit.edu/courses/icub_2017/Machine_Learning_Solutions_iCub_2017.zip)
 
 >### Evening talk
 - [Sim-To-Real Robot Learning with Progressive Nets](../blob/master/material/evening-talks/andrei-rusu.pdf) by Andrei Rusu.
