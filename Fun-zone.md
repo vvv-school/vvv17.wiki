@@ -24,4 +24,4 @@ Some will go to Cinque Terre if the weather is not too terrible (but the forecas
 ![](https://i.imgflip.com/1j37ks.jpg)
 
 
-![](https://imgflip.com/i/1j6biu.jpg)
+![hardwork](https://imgflip.com/i/1j6biu)
