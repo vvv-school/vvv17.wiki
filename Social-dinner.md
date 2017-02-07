@@ -20,7 +20,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Lukas Kaul (vegetarian)
 - [x] Fabian Paus
 - [x] David Busson 
-- [x] Barış Serhan (pizza please)
+- [x] Barış Serhan 
 - [x] Marie Charbonneau (no soja, gluten, mushroom, corn)
 - [ ] Dong Hai Phuong Nguyen
 - [x] Alexis Billier 
