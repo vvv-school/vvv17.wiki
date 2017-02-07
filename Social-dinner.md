@@ -9,7 +9,7 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [x] Francois Foerster (pizza please)
 - [x] Ingo Keller (no fish)
 - [x] Bence Magyar 
-- [ ] Massimiliano Iacono
+- [x] Massimiliano Iacono
 - [x] Elisa Maiettini 
 - [x] Gian Maria Marconi (no fish)
 - [x] Ana Tanevska
