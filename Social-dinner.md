@@ -42,5 +42,5 @@ Please check your name if you plan to attend (no dinner will be offered at the h
 - [ ] Silvio Traversaro
 - [x] Arren Glover
 - [x] Ali Paikan
-- [ ] Giulia Pasquale
+- [x] Giulia Pasquale
 - [x] Raffaello Camoriano
