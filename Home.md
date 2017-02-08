@@ -6,5 +6,5 @@
 - 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
 - 📖 [**School material**](School material)
 - 🍕 [**Social dinner**](Social dinner)
-- 😜 [**"Fun" zone**](Fun zone)
 - 📷 [**Group picture**](Group picture)
+- 😜 [**"Fun" zone**](Fun zone)
