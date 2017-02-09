@@ -5,7 +5,7 @@
 - :busts_in_silhouette: [**Team contest**](Team contest)
 - 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
 - 📖 [**School material**](School material)
-- 🍕 [**Social dinner**](Social dinner)
 - 📷 [**Group picture**](Group picture)
 - 🏅 [**Contest podium**](Contest podium)
+- 🍕 [**Social dinner**](Social dinner)
 - 😜 [**"Fun" zone**](Fun zone)
