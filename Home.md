@@ -7,4 +7,5 @@
 - 📖 [**School material**](School material)
 - 🍕 [**Social dinner**](Social dinner)
 - 📷 [**Group picture**](Group picture)
+- 🏅 [**Contest podium**](Contest podium)
 - 😜 [**"Fun" zone**](Fun zone)
