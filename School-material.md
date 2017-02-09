@@ -93,5 +93,5 @@
 
 ## Day 10 - Wednesday
 
->:busts_in_silhouette: [Team contest](Team contest) as final assignment on the 🤖
-🍕 [Social dinner](Social dinner)
+>- :busts_in_silhouette: [Team contest](Team contest) as final assignment on the 🤖
+- :pizza: [Social dinner](Social dinner)
