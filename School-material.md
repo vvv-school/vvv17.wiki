@@ -27,7 +27,7 @@
 - [Basics for NAO](../blob/master/material/ros/basics-nao.pdf)
 
 >### Evening talk
-- [Acting and interacting in a real world](http://icub.org/winterschool/slides/2017-IIT-kort.pdf) by Danica Kragic.
+- [Acting and interacting in a real world](../blob/master/material/evening-talks/danica-kragic.pdf) by Danica Kragic.
 
 ## Day 3 - Wednesday
 
