@@ -50,6 +50,9 @@
 - [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque)
 - [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
 
+>### Evening talk
+- [Introduction to the Stack Of Tasks A framework for flexible whole-body control of humanoid robots](../blob/master/material/evening-talks/olivier-stasse.pdf) by Olivier Stasse.
+
 ## Day 5 - Friday
 
 >### Robot Vision
