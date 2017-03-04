@@ -79,15 +79,15 @@ Open the terminal and move to the extracted folder and then execute the `install
 $ sudo ./install
 ```
 
-Follow the onscreen instructions. You have to login with your Mathwork account
+Follow the on-screen instructions. You have to login with your MathWorks account
 
-![Image of mathwork login in installer](../blob/master/misc/instructions_matlab_install_login.png)
+![Image of mathwork login in installer](/misc/instructions_matlab_install_login.png)
 
 and when prompted select the correct license you requested (e.g. *Self Serve R2016b Trial* in the following image)
 
-![Image of mathwork login in installer](../blob/master/misc/instructions_matlab_install_license.png)
+![Image of mathwork login in installer](/misc/instructions_matlab_install_license.png)
 
-Finilize the installation following the onscreen instructions and by adding the simlink in `/usr/local/bin`.
+Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
 
 ## Setup environment variables
 We assume that you have the following directories available in your home path:
