@@ -22,11 +22,8 @@ Please, **prepare one slide** to introduce yourself during the **Students presen
 
 Please, **bring your own laptop** 💻 to the school. We will need some code for the _hands-on_ sessions, thus we ask you to prepare your machine (or install our VM) before you come to the school. We will use Linux OS, so if you have Windows or Mac, please use the VM we provide below. If you have a Linux machine, we provide instructions for installing all the software on your own. If this procedure fails (or you simply do not have enough time for it), feel free to use the VM.
 
-* [**Install the code yourself**](#install-the-code-yourself) 
+* [**Install the code yourself**](How-to-prepare-your-system) 
 * [**Download our Virtual Machine (VM)**](#download-our-virtual-machine) 
-
-### Install the code yourself
-Refer to this [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md).
 
 ### Download our Virtual Machine
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
