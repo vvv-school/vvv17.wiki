@@ -2,45 +2,47 @@ The Social Dinner will be at [**Ristorante La Darsena**](https://www.google.it/m
 
 Please tick in your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
 
-- [x] Jean-Baptiste Weibel
-- [X] Nolwenn Briquet-Kerestedjian
-- [X] Joris Guérin
-- [x] Bruno Brito (pizza please)
-- [x] Francois Foerster (pizza please)
-- [x] Ingo Keller (no fish)
-- [x] Bence Magyar 
-- [x] Massimiliano Iacono
-- [x] Elisa Maiettini 
-- [x] Gian Maria Marconi (no fish)
-- [x] Ana Tanevska
-- [x] Adrien Malaisé (vegetarian)
-- [x] TAI PANG, Lawrence Chen
-- [x] Nuno Duarte 
-- [x] Pedro Vicente
-- [x] Lukas Kaul (vegetarian)
-- [x] Fabian Paus
-- [x] David Busson 
-- [x] Barış Serhan 
-- [x] Marie Charbonneau (no soja, gluten, mushroom, corn)
-- [ ] Dong Hai Phuong Nguyen
-- [x] Alexis Billier 
-- [x] Svenja Stark (vegetarian)
-- [x] Damiano Malafronte 
-- [x] Chandrakant Bothe
-- [x] Egor Lakomkin 
-- [x] Mohammad Ali Zamani 
-- [x] Alessandra Rossi
-- [x] Alexandre Antunes 
-- [x] Kyveli Kompatsiari 
-- [x] Chiara Bartolozzi
-- [x] Ugo Pattacini
-- [x] Vadim Tikhanoff
-- [ ] Francesco Nori
-- [x] Lorenzo Natale
-- [x] Francesco Romano
-- [ ] Daniele Pucci
-- [ ] Silvio Traversaro
-- [x] Arren Glover
-- [x] Ali Paikan
-- [x] Giulia Pasquale
-- [x] Raffaello Camoriano
+| Name | Notes |
+| :--- | :---: |
+| <ul><li>[x] Jean-Baptiste Weibel </li></ul> | - |
+| <ul><li>[x] Nolwenn Briquet-Kerestedjian </li></ul> | - |
+| <ul><li>[x] Joris Guérin </li></ul> | - |
+| <ul><li>[x] Bruno Brito </li></ul> | pizza please |
+| <ul><li>[x] Francois Foerster </li></ul> | pizza please |
+| <ul><li>[x] Ingo Keller </li></ul> | no fish |
+| <ul><li>[x] Bence Magyar </li></ul> | - | 
+| <ul><li>[x] Massimiliano Iacono </li></ul> | - |
+| <ul><li>[x] Elisa Maiettini </li></ul> | - | 
+| <ul><li>[x] Gian Maria Marconi </li></ul> | no fish |
+| <ul><li>[x] Ana Tanevska </li></ul> | - |
+| <ul><li>[x] Adrien Malaisé </li></ul> | vegetarian |
+| <ul><li>[x] TAI PANG, Lawrence Chen </li></ul> | - |
+| <ul><li>[x] Nuno Duarte </li></ul> | - | 
+| <ul><li>[x] Pedro Vicente </li></ul> | - |
+| <ul><li>[x] Lukas Kaul </li></ul> | vegetarian |
+| <ul><li>[x] Fabian Paus </li></ul> | - |
+| <ul><li>[x] David Busson </li></ul> | - | 
+| <ul><li>[x] Barış Serhan </li></ul> | - | 
+| <ul><li>[x] Marie Charbonneau </li></ul> | no soja, gluten, mushroom, corn |
+| <ul><li>[ ] Dong Hai Phuong Nguyen </li></ul> | - |
+| <ul><li>[x] Alexis Billier </li></ul> | - | 
+| <ul><li>[x] Svenja Stark </li></ul> | vegetarian |
+| <ul><li>[x] Damiano Malafronte </li></ul> | - | 
+| <ul><li>[x] Chandrakant Bothe </li></ul> | - |
+| <ul><li>[x] Egor Lakomkin </li></ul> | - | 
+| <ul><li>[x] Mohammad Ali Zamani </li></ul> | - | 
+| <ul><li>[x] Alessandra Rossi </li></ul> | - |
+| <ul><li>[x] Alexandre Antunes </li></ul> | - | 
+| <ul><li>[x] Kyveli Kompatsiari </li></ul> | - |
+| <ul><li>[x] Chiara Bartolozzi </li></ul> | - |
+| <ul><li>[x] Ugo Pattacini </li></ul> | - |
+| <ul><li>[x] Vadim Tikhanoff </li></ul> | - |
+| <ul><li>[ ] Francesco Nori </li></ul> | - |
+| <ul><li>[x] Lorenzo Natale </li></ul> | - |
+| <ul><li>[x] Francesco Romano </li></ul> | - |
+| <ul><li>[ ] Daniele Pucci </li></ul> | - |
+| <ul><li>[ ] Silvio Traversaro </li></ul> | - |
+| <ul><li>[x] Arren Glover </li></ul> | - |
+| <ul><li>[x] Ali Paikan </li></ul> | - |
+| <ul><li>[x] Giulia Pasquale </li></ul> | - |
+| <ul><li>[x] Raffaello Camoriano </li></ul> | - |
