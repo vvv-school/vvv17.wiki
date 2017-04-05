@@ -29,12 +29,7 @@ Please, **bring your own laptop** 💻 to the school. We will need some code for
 We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
-- Download our **VM** via _FTPS_ (you need a FTP client like [FileZilla](https://filezilla-project.org)):
-  - URL: **ftp.iit.it**
-  - Port: **990** (default for FTPS)
-  - File: **/vvv/iCub_Ubuntu_16.04_x64.zip**
-  - Username: **vvv2017**
-  - Password: **vvv2017**
+- Download our **VM** from [**Figshare**](https://doi.org/10.6084/m9.figshare.4815046).
 - When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
 - Reserve at least **2048 MB** of memory for the VM. 
 - VM's **credentials** are:
