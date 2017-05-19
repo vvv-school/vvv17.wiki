@@ -1,9 +1,14 @@
-- 💻 [**Instructions to follow before arriving at VVV**](Before-arriving-at-VVV)
-- 📝 [**Instructions for completing assignments**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md) (stick to [**Smoke Testing**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md#smoke-testing))
+### Instructions
+- 💻 [**Before arriving at VVV**](Before-arriving-at-VVV)
+- 📝 [**Completing assignments**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md)
+### Material
 - 📖 [**School material**](School-material) 
+### Services
+- 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
+### Team contest
 - :busts_in_silhouette: [**Team contest**](Team-contest)
 - 🏅 [**Contest podium**](Contest-podium)
-- 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
+### Other
 - 📷 [**Group picture**](Group-picture)
 - 🍕 [**Social dinner**](Social-dinner)
 - 😜 [**"Fun" zone**](Fun-zone)
