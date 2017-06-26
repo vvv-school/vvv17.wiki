@@ -19,7 +19,6 @@ Once you have a GitHub account, ask us to **join the team** dropping an ✉️ t
 Please, **prepare one slide** to introduce yourself during the [**Students presentations**](https://vvv-school.github.io/vvv17/students.html) on the evening of the first day. Then, **send us the pdf** via [✉️](mailto:vvv-admin@iit.it).
 
 ## Prepare your system
-
 Please, **bring your own laptop** 💻 to the school. We will need some code for the _hands-on_ sessions, thus we ask you to prepare your machine (or install our VM) before you come to the school. We will use Linux OS, so if you have Windows or Mac, please use the VM we provide below. If you have a Linux machine, we provide instructions for installing all the software on your own. If this procedure fails (or you simply do not have enough time for it), feel free to use the VM.
 
 * [**Install the code yourself**](How-to-prepare-your-system) 
