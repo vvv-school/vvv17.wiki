@@ -13,7 +13,7 @@
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our School
-Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv-admin@iit.it) or opening a :memo: at our [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1) and providing us with your GitHub _username_.
+Once you have a GitHub account, ask us to **join the team** dropping an ✉️ to our [**mailing list**](mailto:vvv-admin@iit.it) or opening a :memo: at our [**Q&A** system](https://github.com/vvv-school/vvv17/issues/1) and providing us with your GitHub _username_.
 
 ## Get ready to introduce yourself
 Please, **prepare one slide** to introduce yourself during the [**Students presentations**](https://vvv-school.github.io/vvv17/students.html) on the evening of the first day. Then, **send us the pdf** via [✉️](mailto:vvv-admin@iit.it).
@@ -91,7 +91,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A system**](https://github.com/vvv-school/vvv17/issues/1).
+Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Gear up
 In view of attending the school, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace at the school by taking some refresher training. Don't worry though, we're going to cover most of the following points together (some are considered prerequisites, e.g. Linux, C++):
