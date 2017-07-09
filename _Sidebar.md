@@ -8,7 +8,7 @@
 ### Team contest
 - :busts_in_silhouette: [**Team contest**](Team-contest)
 - 🏅 [**Contest podium**](Contest-podium)
-### Other
+### AOB
 - 📷 [**Group picture**](Group-picture)
 - 🍕 [**Social dinner**](Social-dinner)
 - 😜 [**"Fun" zone**](Fun-zone)
