@@ -5,11 +5,11 @@
 - 📝 [**How to complete assignments**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md) (stick to [**Smoke Testing**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md#smoke-testing))
 ### Material
 - 📖 [**School material**](School-material) 
-### Services
-- 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
 ### Team contest
 - :busts_in_silhouette: [**Team contest**](Team-contest)
 - 🏅 [**Contest podium**](Contest-podium)
+### Services
+- 🤖 [**Robot booking**](http://icub.bookedscheduler.com)
 ### AOB
 - 📷 [**Group picture**](Group-picture)
 - 🍕 [**Social dinner**](Social-dinner)
