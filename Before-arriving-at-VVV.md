@@ -66,9 +66,9 @@ $ make
 ```
 
 ## Test your installation
-Set your namespace to prevent clash with other students when connected to the same network:
+Set your namespace to prevent a clash with other students when connected to the same network:
 ```sh
-$ yarp namespace /your-github-username
+$ yarp namespace /<your-github-username>
 ```
 Launch the yarp name server for the first time
 ```sh
@@ -78,7 +78,7 @@ Open up a new console and run the first check:
 ```sh
 $ yarp check
 ```
-expecting as final result the string: "***YARP seems okay!***".
+expecting as the final result the string: "***YARP seems okay!***".
 
 Proceed with a more complete demo:
 ```sh
