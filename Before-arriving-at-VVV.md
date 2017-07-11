@@ -1,6 +1,6 @@
 ## Create your GitHub account
 - If you're not a _GitHubber_ yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
-  We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) extensively during the school for hosting code and material so as collaborate all together ✨  
+  We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) extensively during the school for hosting code and material so as collaborating all together ✨  
 - Thus, provide a **complete profile** 📝, detailing your:
    - _Name_
    - _Surname_
