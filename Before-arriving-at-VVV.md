@@ -29,6 +29,7 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 
 - Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
 - Download our **VM** from [**Figshare**](https://doi.org/10.6084/m9.figshare.4815046).
+  - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
 - When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
 - Reserve at least **2048 MB** of memory for the VM. 
 - VM's **credentials** are:
