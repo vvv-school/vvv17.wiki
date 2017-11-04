@@ -33,8 +33,11 @@ We have made available an **Ubuntu 16.04** VM based on **VMWare**.
 - When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
 - Reserve at least **2048 MB** of memory for the VM. 
 - VM's **credentials** are:
-   - _login_: **icub**.
-   - _password_: **icub**.
+
+   | login | password |
+   | :---: | :---: |
+   | **icub** | **icub** |
+
 - Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
 ```sh
 $ git config --global user.name "[firstname lastname]"
@@ -92,7 +95,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv17/issues/1).
+🤔 Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv17/issues/1).
 
 ## Gear up
 In view of attending the school, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace at the school by taking some refresher training. Don't worry though, we're going to cover most of the following points together (some are considered prerequisites, e.g. Linux, C++):
