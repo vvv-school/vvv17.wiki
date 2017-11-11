@@ -9,7 +9,7 @@
    - _Picture_ (not mandatory, but we appreciate it 😉)
    - _Bio_ (again not mandatory, but appreciated)
 
-**Make sure the email you provide is active**: GitHub will send you notifications 🔔.
+⚠️ **Make sure the email you provide is active**: GitHub will send you notifications 🔔.
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our School
