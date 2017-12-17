@@ -115,7 +115,7 @@ export Caffe_ROOT=${ROBOT_CODE}/caffe
 # liblinear
 export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
 
-# gazebo plugins and model
+# gazebo plugins and models
 source /usr/share/gazebo/setup.sh
 export GAZEBO_PLUGIN_PATH=${ROBOT_CODE}/codyco-superbuild/build/install/lib
 export GAZEBO_MODEL_PATH=${ROBOT_CODE}/codyco-superbuild/build/install/share/gazebo/models
@@ -142,8 +142,8 @@ $ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yar
 ## Setup git configuration
 In order to install the `codyco-superbuild` software you must have git configured on your machine. If you have already performed the following steps, you can jump to the next section.
 ```sh
-$ git config --global user.name "[firstname lastname]"
-$ git config --global user.email "[valid email]"
+$ git config --global user.name "firstname lastname"
+$ git config --global user.email "valid email"
 $ git config --global color.pager true
 $ git config --global color.ui auto
 $ git config --global push.default upstream
