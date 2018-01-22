@@ -33,7 +33,7 @@ $ sudo apt-get install ros-kinetic-nao-meshes
 $ sudo apt-get install ros-kinetic-naoqi-dcm-driver
 $ sudo apt-get install ros-kinetic-naoqi-bridge
 
-# moveIT installation steps
+# MoveIt! installation steps
 $ sudo apt-get install ros-kinetic-moveit
 
 # Caffe dependencies (cpu only installation). If you require CUDA, please install CUDA 8.0 & cuDNN beforehand.
