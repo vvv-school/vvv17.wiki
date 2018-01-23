@@ -53,7 +53,7 @@ Once you obtained your trial licence, you can launch the installer already downl
 ```sh
 sudo ~/Downloads/matlab_R2106b_glnxa64/install
 ```
-and follow the instructions. More details can be found in our [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink).
+and follow the instructions. More details can be found in our [**quick guide**](How-to-prepare-your-system#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
 
 ⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do so, open the terminal, move to the `codyco-superbuild` build directory:
