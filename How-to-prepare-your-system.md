@@ -134,11 +134,6 @@ $ echo "source ~/.bashrc-dev" >> ~/.bashrc
 ```
 And restart the `bash`.
 
-## Setup Yarp autocompletion
-```sh
-$ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yarp_completion
-```
-
 ## Setup git configuration
 In order to install the `codyco-superbuild` software you must have git configured on your machine. If you have already performed the following steps, you can jump to the next section.
 ```sh
@@ -163,6 +158,11 @@ $ cd caffe
 $ git checkout b2982c7eef65a1b94db6f22fb8bb7caa986e6f29
 $ cd ../
 $ git clone https://github.com/robotology/himrep.git
+
+```
+## Setup Yarp autocompletion
+```sh
+$ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yarp_completion
 ```
 
 ## Install the code
